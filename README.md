@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portafolio-xi-jade-97.vercel.app"><img src="https://img.shields.io/badge/Ver_mi_portafolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/></a>
+  <a href="https://portafolio-five-tawny-50.vercel.app"><img src="https://img.shields.io/badge/Ver_mi_portafolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/></a>
   <a href="https://www.linkedin.com/in/rodrigo-flores-53a04b387/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:floresrodrigo905@gmail.com"><img src="https://img.shields.io/badge/Escribirme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -23,7 +23,7 @@
 - 💻 Full Stack: frontend moderno con **React, Next.js, Vue y Angular**, y backend con **Laravel, C#/.NET, Django y Node**.
 - 📱 También desarrollo aplicaciones móviles con **Flutter** y **React Native**.
 - 🚀 Llevo a producción proyectos reales: sistemas de gestión, POS, CRM, ERP, reservas y paneles de datos, con **Supabase**, **Firebase** y bases de datos SQL.
-- 🤖 Trabajo con **IA aplicada al desarrollo**: **Claude Code, agentes y subagentes** para diseñar, construir, probar y revisar más rápido y con mejor calidad.
+- 🤖 Desarrollo con **IA y agentes de código**: **Claude Code**, **Google Antigravity (plan Pro)**, **OpenAI Codex / ChatGPT** y **Cursor (plan de pago)**, para diseñar, construir, probar y revisar más rápido y con mejor calidad.
 - 📚 Sigo aprendiendo y subiendo de nivel cada día para ser cada vez más competitivo.
 
 ---
@@ -71,6 +71,9 @@
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity_Pro-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex_/_ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
 
 ---
 
@@ -78,4 +81,4 @@
 
 - 💼 LinkedIn: [rodrigo-flores](https://www.linkedin.com/in/rodrigo-flores-53a04b387/)
 - 📧 Email: [floresrodrigo905@gmail.com](mailto:floresrodrigo905@gmail.com)
-- 🌐 Portafolio: [portafolio-xi-jade-97.vercel.app](https://portafolio-xi-jade-97.vercel.app)
+- 🌐 Portafolio: [portafolio-five-tawny-50.vercel.app](https://portafolio-five-tawny-50.vercel.app)
